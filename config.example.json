@@ -1,0 +1,7 @@
+{
+  "channel_id": null,
+  "feed_templates": [
+    "https://fxtwitter.com/{handle}/feed.xml",
+    "https://fxtwitter.com/{handle}/feed.atom.xml"
+  ]
+}

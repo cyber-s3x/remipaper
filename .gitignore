@@ -1,0 +1,15 @@
+.env
+token.txt
+
+/*.json
+!/config.example.json
+!/feeds.example.json
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+*.tmp
+.vscode/
+.idea/
