@@ -1,8 +1,6 @@
 # remipaper!
 
-remipaper is a Discord bot (well, you can rename yours) that checks feeds for X accounts and shares new posts as Discord embeds.
-
-remipaper does NOT talk to X directly because fuck ass X API is paid. instead, she asks FxTwitter for RSS/Atom feed pages instead c:
+remipaper is a Discord bot (well, you can rename yours) that checks feeds for X accounts and shares new posts as Discord embeds. she does NOT talk to X directly because fuck ass X API is paid. instead, she asks FxTwitter for RSS/Atom feed pages instead c:
 
 ## how she works
 
@@ -13,7 +11,7 @@ remipaper does NOT talk to X directly because fuck ass X API is paid. instead, s
 5. she skips links saved in `state.json`, shuffles the other entries, and queues up to five. the first post goes out, then later posts are spaced 20 minutes apart
 6. it remembers up to 500 posted links to avoid reposting them! the normal polling loop runs on an eight-hour interval
 
-stuff like the eight-hour interval, five-post cap, spacing, embed color, and default feed templates are set in `main.py`. they are not configurable JSON fields right now.
+stuff like the eight-hour interval, five-post cap, spacing, embed color, and default feed templates are set in `main.py`. they are not configurable JSON fields right now
 
 ## how 2 run (for dummies?)
 
