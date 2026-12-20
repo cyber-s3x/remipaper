@@ -100,7 +100,7 @@ this bot uses **FxTwitter** feed URLs (`fxtwitter.com/{handle}/feed.xml` and `.a
 - **the bot says `invalid_channel`:** it looks up the channel in Discord's local cache; it doesn't fetch an uncached channel from the API. make sure the bot is in the server and can view the text channel. check View Channel, Send Messages, and Embed Links permissions, too~
 - **a custom feed returns no posts:** the URL needs `{handle}` and must return RSS `<item>` entries or standard Atom `<entry>` entries. a profile webpage, JSON response, unsupported XML, non-200 response, or request taking over 15 seconds won't work. request errors are skipped so the bot may just try the next template :sob:
 - **text or media is missing:** the feed service has to include it. the bot extracts common summary/description text and image/video links... it can't invent data FxTwitter didn't give it... lol. the first image becomes the embed image, extra images and videos are links
-- **slash commands haven't appeared:** check the `applications.commands` invite scope. server-specific sync is usually quicker for testing
+- **slash commands haven't appeared:** check the `applications.commands` invite scope. server-specific sync is usually quicker for testing.
 - **it still says paused after restart:** pause state is saved in `state.json`. use `/unpause` to resume
 
 ## feed and posting limits
