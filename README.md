@@ -1,12 +1,12 @@
-# remibot!
+# remipaper!
 
-remibot is a Discord bot (well, you can rename yours) that checks feeds for X accounts and shares new posts as Discord embeds.
+remipaper is a Discord bot (well, you can rename yours) that checks feeds for X accounts and shares new posts as Discord embeds.
 
-remibot does NOT talk to X directly because fuck ass X API is paid. instead, she asks FxTwitter for RSS/Atom feed pages instead c:
+remipaper does NOT talk to X directly because fuck ass X API is paid. instead, she asks FxTwitter for RSS/Atom feed pages instead c:
 
 ## how she works
 
-1. remibot reads `DISCORD_TOKEN` from your environment or a local `.env` file. a private `token.txt` works as a fallback too
+1. remipaper reads `DISCORD_TOKEN` from your environment or a local `.env` file. a private `token.txt` works as a fallback too
 2. she loads the destination from `config.json`, watched handles from `feeds.json`, and its pause/duplicate history from `state.json`. missing JSON files are created with defaults
 3. she registers slash commands with Discord. setting `DISCORD_GUILD_ID` syncs them to one server (handy while testing); leaving it blank syncs globally, which can take longer to show up... just don't
 4. for each handle, she tries the feed URL templates in `config.json` until one returns entries the bot understands
